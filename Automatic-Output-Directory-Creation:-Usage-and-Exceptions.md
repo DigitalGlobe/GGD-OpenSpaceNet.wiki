@@ -4,9 +4,9 @@ You can specify multiple directories as well, i.e. `results/airplane/detection.s
 
 There are exceptions to this feature. You can't use the following for output directories:
 Anything starting with:
-`/vsi 
-PG: 
-EG:`
+`/vsi` 
+`PG:`
+`EG:`
 
 VSI - is used specifically for virtual files
 PG: - is used specifically for Remote Databases
