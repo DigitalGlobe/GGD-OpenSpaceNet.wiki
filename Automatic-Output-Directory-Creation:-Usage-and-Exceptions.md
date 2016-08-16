@@ -12,5 +12,7 @@ Anything starting with:
 `EG:`
 
 VSI - is used specifically for virtual files
+
 PG: - is used specifically for Remote Databases
+
 ES: - is used specifically for Elastic Searching
