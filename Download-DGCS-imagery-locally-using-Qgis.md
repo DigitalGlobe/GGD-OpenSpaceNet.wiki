@@ -6,7 +6,7 @@
 
 3. Once you know which area you want, right-click on the DGCS layer, select `save as`
 
-4. Choose GTiff as your "Format", EPSG:432, WGS 84 for "CRS", uncheck "Create VRT", enter a new bounding box if you want something smaller than the layer extent, calculate the "Resolution" using this formula `360/(2^zoom*256) x 360/(2^zoom*256)`
+4. Choose GTiff as your "Format", EPSG:4326, WGS 84 for "CRS", uncheck "Create VRT", enter a new bounding box if you want something smaller than the layer extent, calculate the "Resolution" using this formula `360/(2^zoom*256) x 360/(2^zoom*256)`
 
   Resolution example using zoom level 18:
 Horizontal: 5.36441803E-6 Vertical:5.36441803E-6
