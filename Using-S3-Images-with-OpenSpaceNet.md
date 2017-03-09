@@ -10,7 +10,7 @@ The file at `/vsis3/deepcore/tmp/national.tif` was uploaded for this example.  A
 
 ## Command Line Arguments Relevant for S3 Images
 
-This command line arguments that are shown in [[Using-Local-Files-with-OpenSkyNet]] are also relevant here.
+This command line arguments that are shown in [[Using-Local-Files-with-OpenSpaceNet]] are also relevant here.
 
 ## Command line variables 
 
