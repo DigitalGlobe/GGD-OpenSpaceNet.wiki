@@ -1,9 +1,9 @@
-## Example OpenSkyNet Call with an S3 Image
+## Example OpenSpaceNet Call with an S3 Image
 
 ```
 AWS_ACCESS_KEY_ID=[AWS_ACCESS_KEY_ID] AWS_SECRET_ACCESS_KEY=[AWS_SECRET_ACCESS_KEY] \
-   ./OpenSkyNet --image /vsis3/bucket/path/to/image.tif --gpu --model /path/to/model.gbdxm \
-   --format shp --output foo.shp --outputLayerName foo --confidence .99 --stepSize 30 --pyramid
+   ./OpenSpaceNet --image /vsis3/bucket/path/to/image.tif --model /path/to/model.gbdxm \
+   --format shp --output foo.shp --output-layer foo --confidence .99 --window-step 30
 ```
 
 The file at `/vsis3/deepcore/tmp/national.tif` was uploaded for this example.  Additionally, `s3://deepcore/tmp/Model_11Apr16.gbdx` may be used as a model, but must be downloaded locally before use.
