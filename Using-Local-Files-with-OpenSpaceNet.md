@@ -1,6 +1,6 @@
 ## Example OpenSkyNet Call with a Local Image
 
-```./OpenSpaceNet --image /path/to/image.tif --model /path/to/model.gbdxm --format shp --output foo.shp --output-layer foo --confidence .99 --window-step 30 --pyramid```
+```./OpenSpaceNet --image /path/to/image.tif --model /path/to/model.gbdxm --format shp --output foo.shp --output-layer foo --confidence .99 --window-step 30```
 
 ## Command Line Arguments Relevant for Local Image
 
